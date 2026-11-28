@@ -1,0 +1,17 @@
+proc survey(box) {
+  let handle = open(box)
+  defer release(handle)
+  repeat page in pages(box) {
+    try {
+      let item = read(handle,page)
+      let reply = yield inspect(item)
+      if reply == stop { break }
+    } catch fault { record(fault); return failed }
+  }
+  return ok
+}
+proc nested(a,b) {
+  let first = open(a); defer release(first)
+  let second = open(b); defer release(second)
+  yield inspect(read(second,1))
+}

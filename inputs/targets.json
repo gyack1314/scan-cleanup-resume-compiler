@@ -1,0 +1,15 @@
+{
+  "portable": {
+    "exceptions": false,
+    "wait": false,
+    "max_suspended": 1,
+    "max_ops_per_entry": 3
+  },
+  "desk": {
+    "exceptions": true,
+    "wait": true,
+    "max_suspended": 4,
+    "max_ops_per_entry": 10
+  },
+  "max_scope_depth": 6
+}
