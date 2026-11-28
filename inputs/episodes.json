@@ -128,5 +128,31 @@
       "scan-c",
       "h3"
     ]
+  ],
+  "caught_fault": [
+    [
+      0,
+      "enter",
+      "scan-d",
+      "south"
+    ],
+    [
+      1,
+      "opened",
+      "scan-d",
+      "h5"
+    ],
+    [
+      2,
+      "read_fault",
+      "scan-d",
+      "page-2"
+    ],
+    [
+      3,
+      "released",
+      "scan-d",
+      "h5"
+    ]
   ]
 }
